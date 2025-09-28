@@ -21,6 +21,6 @@ The Weather API allows you to access real-time weather data from any location in
 1. Enter or search OpenWeatherMap.org in a web browser.
 2. You will be redirected to the ****OpenWeather**** website, as shown below:
 
-<img width="800" height="650" alt="1" src="https://github.com/user-attachments/assets/b6d50642-60da-44a3-a658-e7b0bc574048" />
+<img width="750" height="500" alt="1" src="https://github.com/user-attachments/assets/b6d50642-60da-44a3-a658-e7b0bc574048" />
 3. 
 
